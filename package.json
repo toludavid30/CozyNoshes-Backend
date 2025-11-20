@@ -1,0 +1,32 @@
+{
+  "name": "cozynoshes-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toludavid30/CozyNoshes-Backend.git"
+  },
+  "author": "Tolulope Agbede",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/toludavid30/CozyNoshes-Backend/issues"
+  },
+  "homepage": "https://github.com/toludavid30/CozyNoshes-Backend#readme",
+  "description": "",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^1.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.20.0",
+    "multer": "^2.0.2",
+    "multer-storage-cloudinary": "^4.0.0",
+    "node": "^25.2.1",
+    "nodemailer": "^7.0.10"
+  }
+}
